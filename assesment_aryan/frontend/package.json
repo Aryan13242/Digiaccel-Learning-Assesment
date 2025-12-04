@@ -1,0 +1,14 @@
+{
+  "name": "assessment-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test:e2e": "playwright test",
+    "install:browsers": "playwright install --with-deps"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "axe-core": "^4.6.3",
+    "playwright-axe": "^2.2.0"
+  }
+}

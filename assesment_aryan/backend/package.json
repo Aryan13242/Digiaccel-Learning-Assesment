@@ -1,0 +1,17 @@
+{
+  "name": "assessment-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest --config jest.config.js --runInBand",
+    "test:e2e": "jest --config jest-e2e.config.js --runInBand"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "supertest": "^6.3.3",
+    "@nestjs/testing": "^10.0.0",
+    "sqlite3": "^5.1.6",
+    "cross-env": "^7.0.3"
+  }
+}
